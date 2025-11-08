@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Welcome</title>
+</head>
+<body>
+	<h1>My Profile</h1>
+
+	<form action="/update_profile/" method="post" enctype="multipart/form-data">
+		{% csrf_token %}
+
+		<lable>Name</lable>
+		<input type="text" name="sname" value="{{empdata.sname}}"><br><br>
+
+		<lable>Address</lable>
+		<input type="text" name="sadd" value="{{empdata.sadd}}"><br><br>
+
+		<lable>User Id</lable>
+		<input type="text" name="suserid" value="{{empdata.suserid}}"><br><br>
+
+		<lable>User Password</lable>
+		<input type="text" name="spass" value="{{empdata.spass}}"><br><br>
+
+		<lable>User Image</lable>
+		<input type="file" name="simg" value="">
+		<img src="/media/{{empdata.simg}}" alt="Image" style="height: 50px;">
+		<br><br>
+
+		<input type="submit" name="submit" value="Update">
+	</form>
+
+</body>
+</html>

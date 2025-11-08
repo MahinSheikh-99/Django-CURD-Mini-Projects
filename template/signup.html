@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Home</title>
+</head>
+<body>
+	<h1>SignUp Page</h1>
+	<div>
+		<form action="/signup_submit/" method="post" enctype="multipart/form-data">
+			{% csrf_token %}
+			<label>Name</label>
+			<input type="text" name="sname"><br><br>
+
+			<label>Address</label>
+			<input type="text" name="sadd"><br><br>
+
+			<label>User ID</label>
+			<input type="text" name="suserid"><br><br>
+
+			<label>Password</label>
+			<input type="password" name="spass"><br><br>
+
+			<label>Image</label>
+			<input type="file" name="simg"><br><br>
+
+			<a href="submit/"><button>submit</button></a>
+		</form>
+	</div>
+</body>
+</html>

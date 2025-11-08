@@ -1,0 +1,37 @@
+
+<html>
+<head>
+    
+    {% load static %}
+    <script src="{% static '/js/script.js' %}"></script>
+</head>
+<body>
+    <table border="1px">
+        <th>D-Id</th>
+        <th>Name</th>
+        <th>Address</th>
+        <th>Userid</th>
+        <th>Password</th>
+        <th>Image</th>
+        <th>Action</th>
+        {% for i in empdata %}
+        <tr>
+            <td>{{i.id}}</td>
+            <td>{{i.sname}}</td>
+            <td>{{i.sadd}}</td>
+            <td><a href="{{i.suserid}}">{{i.suserid}}</a></td>
+            <td>{{i.spass}}</td>
+            <td><img src="/media/{{i.simg}}" alt="Image" style="height: 50px;"></td>
+            <td><a href='/delete_data/{{ i.suserid }}' onclick="return myFunction()">Delete</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body> 
+</html>
+
+
+<!-- <script>
+    function myFunction() {
+        confirm("I am an alert box!");
+    }
+</script> -->

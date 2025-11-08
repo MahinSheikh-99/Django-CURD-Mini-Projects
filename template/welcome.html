@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Welcome</title>
+	{% load static %}
+	<link rel="stylesheet" href="{% static '/css/style.css' %}">
+	
+</head>
+<body>
+	<h1 style="background-color: red;">Welcome {{empdata.sname}}</h1>
+
+	<div>
+		<a href="/my_profile/{{empdata.suserid}}">My Profile</a><br><br>
+		<a href="/showall/">Show All Data</a><br><br>
+		<a href="/search_page/">Search</a><br><br>
+	</div>
+</body>
+</html>
